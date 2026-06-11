@@ -1,0 +1,126 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ParvizAgazada\\source\\repos\\CarSaleApplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FAE53594-E555-FCF5-3D81-C1AD40CDB1E9}|CarSaleApplication.csproj|c:\\users\\parvizagazada\\source\\repos\\carsaleapplication\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAE53594-E555-FCF5-3D81-C1AD40CDB1E9}|CarSaleApplication.csproj|solutionrelative:controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAE53594-E555-FCF5-3D81-C1AD40CDB1E9}|CarSaleApplication.csproj|c:\\users\\parvizagazada\\source\\repos\\carsaleapplication\\entities\\image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAE53594-E555-FCF5-3D81-C1AD40CDB1E9}|CarSaleApplication.csproj|solutionrelative:entities\\image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAE53594-E555-FCF5-3D81-C1AD40CDB1E9}|CarSaleApplication.csproj|c:\\users\\parvizagazada\\source\\repos\\carsaleapplication\\entities\\carannouncement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAE53594-E555-FCF5-3D81-C1AD40CDB1E9}|CarSaleApplication.csproj|solutionrelative:entities\\carannouncement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAE53594-E555-FCF5-3D81-C1AD40CDB1E9}|CarSaleApplication.csproj|c:\\users\\parvizagazada\\source\\repos\\carsaleapplication\\entities\\brand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAE53594-E555-FCF5-3D81-C1AD40CDB1E9}|CarSaleApplication.csproj|solutionrelative:entities\\brand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAE53594-E555-FCF5-3D81-C1AD40CDB1E9}|CarSaleApplication.csproj|c:\\users\\parvizagazada\\source\\repos\\carsaleapplication\\entities\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAE53594-E555-FCF5-3D81-C1AD40CDB1E9}|CarSaleApplication.csproj|solutionrelative:entities\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAE53594-E555-FCF5-3D81-C1AD40CDB1E9}|CarSaleApplication.csproj|c:\\users\\parvizagazada\\source\\repos\\carsaleapplication\\carsaleapplication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{FAE53594-E555-FCF5-3D81-C1AD40CDB1E9}|CarSaleApplication.csproj|solutionrelative:carsaleapplication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 209,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\ParvizAgazada\\source\\repos\\CarSaleApplication\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\ParvizAgazada\\source\\repos\\CarSaleApplication\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAYwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T11:49:43.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\ParvizAgazada\\source\\repos\\CarSaleApplication\\Entities\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "Entities\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\ParvizAgazada\\source\\repos\\CarSaleApplication\\Entities\\ApplicationUser.cs",
+              "RelativeToolTip": "Entities\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T11:48:32.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CarSaleApplication.csproj",
+              "DocumentMoniker": "C:\\Users\\ParvizAgazada\\source\\repos\\CarSaleApplication\\CarSaleApplication.csproj",
+              "RelativeDocumentMoniker": "CarSaleApplication.csproj",
+              "ToolTip": "C:\\Users\\ParvizAgazada\\source\\repos\\CarSaleApplication\\CarSaleApplication.csproj",
+              "RelativeToolTip": "CarSaleApplication.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-11T10:55:21.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Image.cs",
+              "DocumentMoniker": "C:\\Users\\ParvizAgazada\\source\\repos\\CarSaleApplication\\Entities\\Image.cs",
+              "RelativeDocumentMoniker": "Entities\\Image.cs",
+              "ToolTip": "C:\\Users\\ParvizAgazada\\source\\repos\\CarSaleApplication\\Entities\\Image.cs",
+              "RelativeToolTip": "Entities\\Image.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T10:47:07.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CarAnnouncement.cs",
+              "DocumentMoniker": "C:\\Users\\ParvizAgazada\\source\\repos\\CarSaleApplication\\Entities\\CarAnnouncement.cs",
+              "RelativeDocumentMoniker": "Entities\\CarAnnouncement.cs",
+              "ToolTip": "C:\\Users\\ParvizAgazada\\source\\repos\\CarSaleApplication\\Entities\\CarAnnouncement.cs",
+              "RelativeToolTip": "Entities\\CarAnnouncement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T10:46:37.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Brand.cs",
+              "DocumentMoniker": "C:\\Users\\ParvizAgazada\\source\\repos\\CarSaleApplication\\Entities\\Brand.cs",
+              "RelativeDocumentMoniker": "Entities\\Brand.cs",
+              "ToolTip": "C:\\Users\\ParvizAgazada\\source\\repos\\CarSaleApplication\\Entities\\Brand.cs",
+              "RelativeToolTip": "Entities\\Brand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T10:42:35.674Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
